@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "CodeCraft | Learning for Curious Minds",
+  title: "Kode Qraft | Learning for Curious Minds",
   description:
     "Live online K–12 learning in coding, mathematics, creativity and technology for curious young learners.",
 };

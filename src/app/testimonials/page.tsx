@@ -11,13 +11,13 @@ export default function TestimonialsPage() {
 
             <h1>
               What parents and learners
-              <span> say about CodeCraft.</span>
+              <span> say about Kode Qraft.</span>
             </h1>
 
             <p>
               We believe every learner should have the opportunity
               to explore, create and grow through technology.
-              We would love to hear about your CodeCraft experience.
+              We would love to hear about your Kode Qraft experience.
             </p>
           </div>
           <div className="page-hero-media">
@@ -72,7 +72,7 @@ export default function TestimonialsPage() {
             <p>
               Has your child built a game, created an animation,
               explored Python or discovered something new?
-              Share your experience with the CodeCraft team.
+              Share your experience with the Kode Qraft team.
             </p>
 
             <Link href="/contact" className="primary-button">

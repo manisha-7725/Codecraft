@@ -5,13 +5,13 @@ export default function AboutPage() {
     <main className="inner-page">
       <section className="programs-page-hero">
         <div className="container">
-          <div className="eyebrow">ABOUT CODECRAFT</div>
+          <div className="eyebrow">ABOUT KODE QRAFT</div>
           <h1>
             Curious minds.
             <span> Creative futures.</span>
           </h1>
           <p>
-            CodeCraft is an online K–12 learning community helping young
+            Kode Qraft is an online K–12 learning community helping young
             learners build lasting skills in coding, mathematics, creativity,
             and technology.
           </p>

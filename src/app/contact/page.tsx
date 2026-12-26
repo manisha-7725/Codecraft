@@ -3,7 +3,7 @@ export default function ContactPage() {
     <main className="inner-page">
       <section className="programs-page-hero">
         <div className="container">
-          <div className="eyebrow">CONTACT CODECRAFT</div>
+          <div className="eyebrow">CONTACT KODE QRAFT</div>
           <h1>
             Let&apos;s find the right
             <span> learning path.</span>
@@ -16,35 +16,48 @@ export default function ContactPage() {
       </section>
 
       <section className="contact-section">
-        <div className="container">
+        <div className="container contact-qr-layout">
           <div className="contact-copy">
             <div className="eyebrow light">START A CONVERSATION</div>
             <h2>Reach out directly.</h2>
             <p>
-              Connect with our team on WhatsApp or Email and we will help
+              Connect with our team on WhatsApp or Gmail and we will help
               recommend the right program and schedule.
             </p>
 
             <div className="contact-shortcuts">
               <a
-                href="https://wa.me/9779817727901"
+                href="https://wa.me/9779763376261"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <span>☏</span>
                 <span>
                   <b>WhatsApp</b>
-                  <small>9817727901</small>
+                  <small>+977 9763376261</small>
                 </span>
               </a>
-              <a href="mailto:rouniyarmanisha@gmail.com">
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=support.kodeqraft@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <span>✉</span>
                 <span>
-                  <b>Email</b>
-                  <small>rouniyarmanisha@gmail.com</small>
+                  <b>Gmail</b>
+                  <small>support.kodeqraft@gmail.com</small>
                 </span>
               </a>
             </div>
+          </div>
+
+          <div className="whatsapp-qr-card">
+            <img
+              src="/whatsapp-qr.jpg"
+              alt="Scan to chat with Kode Qraft on WhatsApp"
+              className="whatsapp-qr-image"
+            />
+            <p>Scan QR code to enquire on WhatsApp</p>
           </div>
         </div>
       </section>

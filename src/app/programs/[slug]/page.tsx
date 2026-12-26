@@ -81,7 +81,7 @@ export default async function ProgramPage({
 
   const title = program ? program.title : course!.title;
   const eyebrow = program
-    ? "CODECRAFT LEARNING PROGRAM"
+    ? "KODE QRAFT LEARNING PROGRAM"
     : `${course!.level.toUpperCase()} · ${course!.levelName.toUpperCase()}`;
   const subtitle = program
     ? program.age
@@ -106,7 +106,7 @@ export default async function ProgramPage({
             <p className="program-description">{description}</p>
 
             <a
-              href="https://wa.me/9779817727901"
+              href="https://wa.me/9779763376261"
               target="_blank"
               rel="noopener noreferrer"
               className="program-enquiry-button"
@@ -167,11 +167,11 @@ export default async function ProgramPage({
       <section className="program-detail-cta">
         <h2>Ready to Start Learning?</h2>
         <p>
-          Let your child explore, create and build confidence with CodeCraft.
+          Let your child explore, create and build confidence with Kode Qraft.
         </p>
 
         <a
-          href="https://wa.me/9779817727901"
+          href="https://wa.me/9779763376261"
           target="_blank"
           rel="noopener noreferrer"
         >

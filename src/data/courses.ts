@@ -31,13 +31,13 @@ export const courses: Course[] = [
   },
   {
     slug: "codecraft-junior",
-    title: "CodeCraft Junior",
+    title: "Kode Qraft Junior",
     level: "Level 1",
     levelName: "Spark",
     grades: "KG–3",
     lessons: "12",
     platform: "Code.org",
-    image: "/codecraft-hero.png",
+    image: "/kodeqraft-hero.png",
     description:
       "Learn the first steps of programming through playful puzzles and interactive coding challenges.",
     idealFor:
@@ -51,7 +51,7 @@ export const courses: Course[] = [
     grades: "KG–3",
     lessons: "14",
     platform: "Code.org, Scratch",
-    image: "/kids-learning.png",
+    image: "/courses/junior-coder.jpg",
     description:
       "Explore sprites, sounds and movement while creating your own interactive coding projects.",
     idealFor:
@@ -103,13 +103,13 @@ export const courses: Course[] = [
   },
   {
     slug: "pro-codecraft",
-    title: "Pro CodeCraft",
+    title: "Pro Kode Qraft",
     level: "Level 2",
     levelName: "Build",
     grades: "4–6",
     lessons: "16",
     platform: "PictoBlox",
-    image: "/course-ai.jpg",
+    image: "/kids-learning.png",
     description:
       "Explore sensors, sound and simple AI features such as face and speech recognition using blocks.",
     idealFor:
@@ -139,7 +139,7 @@ export const courses: Course[] = [
     grades: "7–9",
     lessons: "16",
     platform: "MIT App Inventor",
-    image: "/kids-learning.png",
+    image: "/courses/pro-coder.jpg",
     description:
       "Design and build your own mobile applications using screens, buttons and data.",
     idealFor:
@@ -153,7 +153,7 @@ export const courses: Course[] = [
     grades: "7–9",
     lessons: "14",
     platform: "Scratch",
-    image: "/programs-banner.jpg",
+    image: "/courses/game-masterclass.jpg",
     description:
       "Build multi-level games with scoring systems, clones and smooth character movement.",
     idealFor:
@@ -167,7 +167,7 @@ export const courses: Course[] = [
     grades: "7–9",
     lessons: "18",
     platform: "Google Colab",
-    image: "/codecraft-hero.png",
+    image: "/courses/python-explorers.jpg",
     description:
       "Learn Python variables, loops, conditions and functions through practical coding challenges.",
     idealFor:
@@ -181,7 +181,7 @@ export const courses: Course[] = [
     grades: "7–9",
     lessons: "12",
     platform: "Google Colab",
-    image: "/course-scratch.jpg",
+    image: "/courses/turtlenova-python.jpg",
     description:
       "Create colorful patterns, shapes and animations using Python Turtle graphics and logical thinking.",
     idealFor:
@@ -195,7 +195,7 @@ export const courses: Course[] = [
     grades: "7–9",
     lessons: "8",
     platform: "Scratch",
-    image: "/course-heritage.jpg",
+    image: "/courses/heritage-create.jpg",
     description:
       "Tell stories about Himalayan heritage and culture through creative coding projects.",
     idealFor:
@@ -211,7 +211,7 @@ export const courses: Course[] = [
     grades: "10–12",
     lessons: "18",
     platform: "Google Colab",
-    image: "/programs-banner.jpg",
+    image: "/courses/python-beginner.jpg",
     description:
       "Start Python programming with data types, loops, functions, lists and a practical mini project.",
     idealFor:
@@ -225,7 +225,7 @@ export const courses: Course[] = [
     grades: "10–12",
     lessons: "12",
     platform: "Google Colab",
-    image: "/testimonials-banner.jpg",
+    image: "/courses/turtlenova-pro.jpg",
     description:
       "Explore advanced Python graphics, functions, recursion and generative art.",
     idealFor:
@@ -253,7 +253,7 @@ export const courses: Course[] = [
     grades: "10–12",
     lessons: "8",
     platform: "PictoBlox",
-    image: "/codecraft-hero.png",
+    image: "/courses/codeninjas.jpg",
     description:
       "Solve mission-based coding puzzles and develop programming skills through interactive challenges.",
     idealFor:
@@ -268,7 +268,7 @@ export const courses: Course[] = [
     grades: "10–12",
     lessons: "8",
     platform: "Python, Pygame",
-    image: "/course-games.jpg",
+    image: "/courses/pygame-studio.jpg",
     description:
       "Build your own 2D games using Python, sprites, sound and scoring systems.",
     idealFor:

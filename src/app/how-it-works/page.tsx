@@ -32,14 +32,14 @@ export default function HowItWorksPage() {
     <main className="inner-page">
       <section className="programs-page-hero">
         <div className="container">
-          <div className="eyebrow">HOW CODECRAFT WORKS</div>
+          <div className="eyebrow">HOW KODE QRAFT WORKS</div>
           <h1>
             Simple steps to start
             <span> learning with confidence.</span>
           </h1>
           <p>
             From choosing the right grade pathway to building real projects in
-            live online classes, here is how learners get started at CodeCraft.
+            live online classes, here is how learners get started at Kode Qraft.
           </p>
         </div>
       </section>
@@ -58,7 +58,7 @@ export default function HowItWorksPage() {
 
       <section className="container additional-learning">
         <div className="section-heading">
-          <div className="eyebrow">THE CODECRAFT EXPERIENCE</div>
+          <div className="eyebrow">THE KODE QRAFT EXPERIENCE</div>
           <h2>Learning that goes beyond the screen</h2>
           <p>
             Every session combines structured guidance, hands-on practice, and

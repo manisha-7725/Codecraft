@@ -21,7 +21,7 @@ export default function ProgramsPage() {
       <section className="programs-page-hero">
         <div className="container page-hero-grid">
           <div>
-            <div className="eyebrow">CODECRAFT LEARNING PATHWAY</div>
+            <div className="eyebrow">KODE QRAFT LEARNING PATHWAY</div>
             <h1>
               Find the right course.
               <span> Build what comes next.</span>
@@ -127,7 +127,7 @@ export default function ProgramsPage() {
           <div className="eyebrow">MORE WAYS TO LEARN</div>
           <h2>Learning beyond coding</h2>
           <p>
-            CodeCraft also offers additional learning support
+            Kode Qraft also offers additional learning support
             for different interests and goals.
           </p>
         </div>

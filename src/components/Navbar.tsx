@@ -1,12 +1,31 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [darkMode, setDarkMode] = useState(false);
   const pathname = usePathname();
+
+  useEffect(() => {
+    const saved = localStorage.getItem("kodeqraft-theme");
+    const isDark = saved === "dark";
+    setDarkMode(isDark);
+    document.documentElement.setAttribute(
+      "data-theme",
+      isDark ? "dark" : "light"
+    );
+  }, []);
+
+  function toggleTheme() {
+    const next = !darkMode;
+    setDarkMode(next);
+    const theme = next ? "dark" : "light";
+    localStorage.setItem("kodeqraft-theme", theme);
+    document.documentElement.setAttribute("data-theme", theme);
+  }
 
   function closeMenu() {
     setMenuOpen(false);
@@ -15,19 +34,36 @@ export default function Navbar() {
   return (
     <header className="site-header">
       <div className="container nav-wrap">
-        <Link className="brand" href="/" aria-label="CodeCraft home" onClick={closeMenu}>
-          <img src="/logo-full.webp" alt="CodeCraft" />
+        <Link
+          className="brand"
+          href="/"
+          aria-label="Kode Qraft home"
+          onClick={closeMenu}
+        >
+          <img src="/kodeqraft-logo.jpg" alt="Kode Qraft" />
         </Link>
 
-        <button
-          className="menu-button"
-          type="button"
-          aria-label="Toggle navigation"
-          aria-expanded={menuOpen}
-          onClick={() => setMenuOpen((prev) => !prev)}
-        >
-          {menuOpen ? "×" : "☰"}
-        </button>
+        <div className="nav-controls">
+          <button
+            className="theme-toggle"
+            type="button"
+            aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
+            title={darkMode ? "Switch to light mode" : "Switch to dark mode"}
+            onClick={toggleTheme}
+          >
+            {darkMode ? "☀️" : "🌙"}
+          </button>
+
+          <button
+            className="menu-button"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen((prev) => !prev)}
+          >
+            {menuOpen ? "×" : "☰"}
+          </button>
+        </div>
 
         <nav className={`main-nav ${menuOpen ? "open" : ""}`}>
           <Link
